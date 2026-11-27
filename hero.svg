@@ -1,0 +1,237 @@
+<svg width="1200" height="340" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050508" />
+      <stop offset="55%" stop-color="#090910" />
+      <stop offset="100%" stop-color="#0C0A1D" />
+    </linearGradient>
+
+    <radialGradient id="ambientGlow" cx="78%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.32" />
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#050508" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A5B4FC" stop-opacity="0.9" />
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="75%" stop-color="#E4E4E7" />
+      <stop offset="100%" stop-color="#A5B4FC" />
+    </linearGradient>
+
+    <linearGradient id="cubeTop" x1="0" y1="-78" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C7D2FE" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.08" />
+    </linearGradient>
+
+    <linearGradient id="cubeLeft" x1="-68" y1="-39" x2="0" y2="78" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#1E1B4B" stop-opacity="0.35" />
+    </linearGradient>
+
+    <linearGradient id="cubeRight" x1="68" y1="-39" x2="0" y2="78" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#312E81" stop-opacity="0.18" />
+    </linearGradient>
+
+    <linearGradient id="gridFade" x1="0" y1="215" x2="0" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0" />
+      <stop offset="45%" stop-color="#6366F1" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.35" />
+    </linearGradient>
+
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="cardClip">
+      <rect width="1200" height="340" rx="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif;
+      font-weight: 700;
+      letter-spacing: -1.8px;
+    }
+    .sub {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif;
+      font-weight: 500;
+      letter-spacing: -0.2px;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      letter-spacing: 1.4px;
+    }
+    .cube-outer {
+      animation: floatOuter 5.5s ease-in-out infinite;
+    }
+    .cube-inner {
+      animation: floatInner 5.5s ease-in-out infinite;
+    }
+    .shadow-floor {
+      transform-origin: 945px 282px;
+      animation: shadowScale 5.5s ease-in-out infinite;
+    }
+    .orbit-1 {
+      stroke-dasharray: 90 520;
+      animation: orbitRun 4.8s linear infinite;
+    }
+    .orbit-2 {
+      stroke-dasharray: 65 480;
+      animation: orbitRunRev 6.4s linear infinite;
+    }
+    .pulse-dot {
+      animation: dotPulse 2.4s ease-in-out infinite;
+    }
+    .beam {
+      animation: sweepBeam 6s ease-in-out infinite;
+    }
+    .p1 { animation: driftA 7s ease-in-out infinite; }
+    .p2 { animation: driftB 8.5s ease-in-out infinite; }
+    .p3 { animation: driftA 6s ease-in-out infinite reverse; }
+
+    @keyframes floatOuter {
+      0%, 100% { transform: translate(945px, 166px); }
+      50% { transform: translate(945px, 148px); }
+    }
+    @keyframes floatInner {
+      0%, 100% { transform: translate(945px, 166px); }
+      50% { transform: translate(945px, 140px); }
+    }
+    @keyframes shadowScale {
+      0%, 100% { transform: scale(1); opacity: 0.48; }
+      50% { transform: scale(0.76); opacity: 0.22; }
+    }
+    @keyframes orbitRun {
+      from { stroke-dashoffset: 610; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes orbitRunRev {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: 545; }
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    @keyframes sweepBeam {
+      0% { transform: translateX(-420px); opacity: 0; }
+      20% { opacity: 1; }
+      80% { opacity: 1; }
+      100% { transform: translateX(1320px); opacity: 0; }
+    }
+    @keyframes driftA {
+      0%, 100% { transform: translateY(0px); opacity: 0.45; }
+      50% { transform: translateY(-10px); opacity: 0.95; }
+    }
+    @keyframes driftB {
+      0%, 100% { transform: translateY(0px); opacity: 0.3; }
+      50% { transform: translateY(10px); opacity: 0.85; }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    
+    <rect width="1200" height="340" fill="url(#bg)" />
+    <rect width="1200" height="340" fill="url(#ambientGlow)" />
+
+    
+    <g stroke="url(#gridFade)" stroke-width="1">
+      <line x1="0" y1="238" x2="1200" y2="238" />
+      <line x1="0" y1="258" x2="1200" y2="258" />
+      <line x1="0" y1="284" x2="1200" y2="284" />
+      <line x1="0" y1="316" x2="1200" y2="316" />
+
+      <line x1="600" y1="215" x2="80" y2="340" />
+      <line x1="690" y1="215" x2="310" y2="340" />
+      <line x1="780" y1="215" x2="540" y2="340" />
+      <line x1="865" y1="215" x2="770" y2="340" />
+      <line x1="945" y1="215" x2="945" y2="340" />
+      <line x1="1025" y1="215" x2="1120" y2="340" />
+      <line x1="1105" y1="215" x2="1280" y2="340" />
+    </g>
+
+    
+    <rect class="beam" x="0" y="0" width="320" height="2" fill="url(#shimmer)" />
+
+    
+    <circle class="p1" cx="760" cy="86" r="2.2" fill="#A5B4FC" />
+    <circle class="p2" cx="1110" cy="112" r="2.5" fill="#C4B5FD" />
+    <circle class="p3" cx="818" cy="242" r="1.8" fill="#818CF8" />
+    <circle class="p1" cx="1085" cy="238" r="2" fill="#E0E7FF" />
+
+    
+    <ellipse class="shadow-floor" cx="945" cy="282" rx="74" ry="14" fill="#000000" />
+    <ellipse class="shadow-floor" cx="945" cy="282" rx="48" ry="8" fill="#6366F1" opacity="0.35" />
+
+    
+    <g transform="translate(945, 162)">
+      <ellipse cx="0" cy="4" rx="142" ry="42" transform="rotate(-18)" stroke="#6366F1" stroke-opacity="0.22" stroke-width="1.2" />
+      <ellipse class="orbit-1" cx="0" cy="4" rx="142" ry="42" transform="rotate(-18)" stroke="#A5B4FC" stroke-width="2" stroke-linecap="round" />
+
+      <ellipse cx="0" cy="4" rx="116" ry="34" transform="rotate(24)" stroke="#8B5CF6" stroke-opacity="0.18" stroke-width="1" />
+      <ellipse class="orbit-2" cx="0" cy="4" rx="116" ry="34" transform="rotate(24)" stroke="#C4B5FD" stroke-width="1.6" stroke-linecap="round" />
+    </g>
+
+    
+    <g class="cube-inner">
+      <circle cx="0" cy="0" r="46" fill="url(#coreGlow)" />
+      <polygon points="0,-32 28,-16 0,0 -28,-16" fill="#C7D2FE" fill-opacity="0.65" stroke="#E0E7FF" stroke-width="1" />
+      <polygon points="-28,-16 0,0 0,32 -28,16" fill="#6366F1" fill-opacity="0.7" stroke="#A5B4FC" stroke-width="1" />
+      <polygon points="28,-16 0,0 0,32 28,16" fill="#8B5CF6" fill-opacity="0.75" stroke="#DDD6FE" stroke-width="1" />
+    </g>
+
+    
+    <g class="cube-outer">
+      
+      <line x1="0" y1="-78" x2="0" y2="0" stroke="#A5B4FC" stroke-opacity="0.2" stroke-dasharray="3 4" />
+      <line x1="-68" y1="39" x2="0" y2="0" stroke="#A5B4FC" stroke-opacity="0.2" stroke-dasharray="3 4" />
+      <line x1="68" y1="39" x2="0" y2="0" stroke="#A5B4FC" stroke-opacity="0.2" stroke-dasharray="3 4" />
+
+      
+      <polygon points="0,-78 68,-39 0,0 -68,-39" fill="url(#cubeTop)" stroke="#C7D2FE" stroke-opacity="0.7" stroke-width="1.4" />
+      <polygon points="-68,-39 0,0 0,78 -68,39" fill="url(#cubeLeft)" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.4" />
+      <polygon points="68,-39 0,0 0,78 68,39" fill="url(#cubeRight)" stroke="#A78BFA" stroke-opacity="0.65" stroke-width="1.4" />
+
+      
+      <circle cx="0" cy="-78" r="2.6" fill="#FFFFFF" />
+      <circle cx="68" cy="-39" r="2.2" fill="#C7D2FE" />
+      <circle cx="-68" cy="-39" r="2.2" fill="#C7D2FE" />
+      <circle cx="0" cy="0" r="2.6" fill="#FFFFFF" />
+      <circle cx="0" cy="78" r="2.2" fill="#A5B4FC" />
+    </g>
+
+    
+    <g transform="translate(68, 0)">
+      
+      <rect x="0" y="64" width="286" height="28" rx="14" fill="#18181B" fill-opacity="0.85" stroke="#27272A" stroke-width="1" />
+      <circle class="pulse-dot" cx="18" cy="78" r="3.8" fill="#818CF8" />
+      <text x="32" y="82" fill="#D4D4D8" font-size="11" class="mono">INDEPENDENT PRODUCT BUILDER</text>
+
+      
+      <text x="0" y="164" fill="url(#titleGrad)" font-size="60" class="title">Sipten Raja</text>
+
+      
+      <text x="0" y="206" fill="#E4E4E7" font-size="19" class="sub">SaaS Products  ·  3D Web  ·  Motion Engineering  ·  n8n AI</text>
+
+      
+      <text x="0" y="242" fill="#A1A1AA" font-size="14.5" class="sub">Spatial interfaces, kinetic web systems, and autonomous workflows — built in code.</text>
+
+      
+      <line x1="0" y1="274" x2="460" y2="274" stroke="#27272A" stroke-width="1" />
+      <text x="0" y="298" fill="#818CF8" font-size="12" class="mono">SIPTENRAJA.VERCEL.APP</text>
+    </g>
+
+    
+    <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="15.25" stroke="#27272A" stroke-width="1.5" />
+  </g>
+</svg>
