@@ -1,14 +1,38 @@
+<!-- CINEMATIC WELCOME HEADER -->
 <div align="center">
 
-<a href="https://siptenraja.vercel.app/">
-  <img src="./hero.svg" width="100%" alt="Sipten Raja — 3D Web, Motion Engineering & AI Systems" />
+<a href="https://contra.com/sipten_raja_xi3dams0?referralExperimentNid=DEFAULT_REFERRAL_PROGRAM&referrerUsername=sipten_raja_xi3dams0">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090B,100:18181B&height=240&section=header&text=%E2%9C%A7%20WELCOME%20%E2%9C%A7&fontSize=44&fontColor=FAFAFA&fontAlignY=38&desc=Sipten%20Raja%20%C2%B7%20Independent%20Product%20Builder&descAlignY=62&descSize=17&descColor=A1A1AA" width="100%" alt="Sipten Raja Welcome" />
 </a>
 
-<br/><br/>
+<!-- FLUID TRANSITION WAVE -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:3B82F6,100:06B6D4&height=90&section=header" width="100%" alt="Fluid Transition" />
 
+<br/>
+
+<!-- BRAND LOGO + EXECUTIVE INTRO -->
+<table width="100%">
+<tr>
+<td width="30%" align="center" valign="middle">
+  <img src="./logo.png" width="190" alt="Sipten Raja Brand Logo" />
+</td>
+<td width="70%" valign="middle">
+
+# Sipten Raja
+**Independent Product Builder · SaaS, 3D Web & n8n AI Systems**
+
+I architect full-stack SaaS products, custom 3D web experiences, and autonomous n8n AI workflows for founders — shipped end-to-end in code with zero agency bloat.
+
+<br/>
+
+<a href="https://contra.com/sipten_raja_xi3dams0?referralExperimentNid=DEFAULT_REFERRAL_PROGRAM&referrerUsername=sipten_raja_xi3dams0"><img src="https://img.shields.io/badge/Hire_On_Contra-FF5A5F?style=for-the-badge&logo=contra&logoColor=white" alt="Contra" /></a>
 <a href="https://siptenraja.vercel.app/"><img src="https://img.shields.io/badge/Live_Portfolio-09090B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/siptenraja"><img src="https://img.shields.io/badge/LinkedIn-09090B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:siptenfreelance@gmail.com"><img src="https://img.shields.io/badge/Start_a_Project-4F46E5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -22,14 +46,14 @@
 <tr>
 <td width="50%" valign="top">
 
-**3D Web & Motion Engineering**  
-Interactive Three.js / WebGL scenes, GSAP kinetic scroll systems, and lag-free 60fps UI motion coded directly in production.
+**3D Web & Fluid Motion**  
+Interactive Three.js / WebGL scenes, GSAP scroll systems, and smooth 60fps UI transitions engineered directly in production.
 
 </td>
 <td width="50%" valign="top">
 
 **Full-Stack SaaS Products**  
-End-to-end web applications built with Next.js, React, TypeScript, and Node.js — engineered for speed and mobile clarity.
+End-to-end web applications built with Next.js, React, TypeScript, and Node.js — optimized for speed and scale.
 
 </td>
 </tr>
@@ -37,13 +61,13 @@ End-to-end web applications built with Next.js, React, TypeScript, and Node.js �
 <td width="50%" valign="top">
 
 **Autonomous n8n AI Systems**  
-Custom multi-agent workflows, outbound pipelines, and API orchestrations that automate complex business operations.
+Custom multi-agent workflows, outbound pipelines, and API orchestrations that eliminate manual operational bottlenecks.
 
 </td>
 <td width="50%" valign="top">
 
-**Data Pipelines & Systems**  
-Structured data cleaning, Power Query pipelines, and executive reporting systems built for operational leverage.
+**Data Pipelines & Power Query**  
+Structured data cleaning, Power Query pipelines, and automated reporting systems built for operational clarity.
 
 </td>
 </tr>
@@ -51,47 +75,41 @@ Structured data cleaning, Power Query pipelines, and executive reporting systems
 
 ---
 
-### Selected Live Work
+### Featured Builds (Live Demos)
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-
-#### [Sipten Raja Portfolio](https://siptenraja.vercel.app/)
-Next.js 16 interactive showcase featuring scroll-triggered lazy video playback, 3D spatial motion, and sub-second mobile loading.
-
-`Next.js` `TypeScript` `3D Motion`  
-**[Explore Live →](https://siptenraja.vercel.app/)**
-
+  <a href="https://siptenraja.vercel.app/">
+    <img src="./portfolio-demo.gif" width="100%" alt="Sipten Raja Portfolio Demo" />
+  </a>
+  <br/><br/>
+  <b>Sipten Raja Portfolio</b><br/>
+  Next.js interactive showcase featuring spatial scroll motion, 3D depth, and sub-second mobile performance.<br/>
+  <a href="https://siptenraja.vercel.app/"><b>Explore Live →</b></a>
 </td>
 <td width="50%" valign="top">
-
-#### [SalesFlow](https://salesflow-tawny.vercel.app/)
-Modern B2B SaaS platform interface built for high conversion, crisp information hierarchy, and fluid micro-interactions.
-
-`React` `Full-Stack` `SaaS UI`  
-**[Explore Live →](https://salesflow-tawny.vercel.app/)**
-
+  <a href="https://salesflow-tawny.vercel.app/">
+    <img src="./salesflow-demo.gif" width="100%" alt="SalesFlow SaaS Demo" />
+  </a>
+  <br/><br/>
+  <b>SalesFlow — B2B SaaS Platform</b><br/>
+  High-conversion SaaS interface built with React, crisp data hierarchy, and fluid interaction states.<br/>
+  <a href="https://salesflow-tawny.vercel.app/"><b>Explore Live →</b></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-#### [Nexa Financial Platform](https://nexa-financial-platform.vercel.app/)
-Executive-grade fintech web experience engineered with visual depth, responsive grids, and structured analytics UX.
-
-`Next.js` `Tailwind CSS` `FinTech UI`  
-**[Explore Live →](https://nexa-financial-platform.vercel.app/)**
-
+  <br/>
+  <b>Nexa Financial Platform</b><br/>
+  Executive fintech web application engineered with Next.js, Tailwind CSS, and structured analytics UX.<br/>
+  <a href="https://nexa-financial-platform.vercel.app/"><b>Explore Live →</b></a>
 </td>
 <td width="50%" valign="top">
-
-#### [Savora Hospitality](https://savora-restaurant-psi.vercel.app/)
-High-conversion custom brand web experience designed for hospitality businesses with smooth visual storytelling.
-
-`Web Design` `Motion UI` `Performance`  
-**[Explore Live →](https://savora-restaurant-psi.vercel.app/)**
-
+  <br/>
+  <b>Savora Hospitality</b><br/>
+  High-conversion custom brand web experience designed for hospitality businesses with smooth visual storytelling.<br/>
+  <a href="https://savora-restaurant-psi.vercel.app/"><b>Explore Live →</b></a>
 </td>
 </tr>
 </table>
@@ -119,6 +137,6 @@ High-conversion custom brand web experience designed for hospitality businesses 
 
 <div align="center">
 
-**Direct Inquiries:** [siptenfreelance@gmail.com](mailto:siptenfreelance@gmail.com)  ·  **Portfolio:** [siptenraja.vercel.app](https://siptenraja.vercel.app/)  ·  **LinkedIn:** [in/siptenraja](https://www.linkedin.com/in/siptenraja)
+**Work With Me:** [Hire on Contra](https://contra.com/sipten_raja_xi3dams0?referralExperimentNid=DEFAULT_REFERRAL_PROGRAM&referrerUsername=sipten_raja_xi3dams0) &nbsp;·&nbsp; [siptenfreelance@gmail.com](mailto:siptenfreelance@gmail.com) &nbsp;·&nbsp; [siptenraja.vercel.app](https://siptenraja.vercel.app/)
 
 </div>
