@@ -1,0 +1,74 @@
+<svg width="400" height="320" viewBox="0 0 400 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="blueFront" x1="80" y1="80" x2="260" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8" />
+      <stop offset="50%" stop-color="#0A24C8" />
+      <stop offset="100%" stop-color="#06147A" />
+    </linearGradient>
+    <linearGradient id="blueBevel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#1E3A8A" />
+    </linearGradient>
+
+    
+    <linearGradient id="redFront" x1="200" y1="80" x2="320" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6B0F1A" />
+      <stop offset="55%" stop-color="#45060C" />
+      <stop offset="100%" stop-color="#240205" />
+    </linearGradient>
+    <linearGradient id="redBevel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B91C1C" />
+      <stop offset="100%" stop-color="#3B050B" />
+    </linearGradient>
+
+    
+    <linearGradient id="orbitGrad" x1="30" y1="220" x2="370" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#E0E7FF" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#93C5FD" stop-opacity="0.35" />
+    </linearGradient>
+  </defs>
+
+  
+  <ellipse cx="198" cy="155" rx="176" ry="74" transform="rotate(-22 198 155)" stroke="url(#orbitGrad)" stroke-width="2" fill="none" />
+
+  
+  <g>
+    
+    <polygon points="182,82 192,86 112,248 102,244" fill="#040D54" />
+    
+    <polygon points="182,82 214,82 124,244 88,248" fill="url(#blueFront)" stroke="url(#blueBevel)" stroke-width="1.5" stroke-linejoin="round" />
+    
+    <line x1="184" y1="84" x2="212" y2="84" stroke="#93C5FD" stroke-width="2" stroke-linecap="round" />
+  </g>
+
+  
+  <g>
+    
+    <polygon points="148,208 276,208 292,240 132,244" fill="url(#blueFront)" stroke="url(#blueBevel)" stroke-width="1.5" stroke-linejoin="round" />
+    
+    <line x1="150" y1="210" x2="274" y2="210" stroke="#60A5FA" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+
+  
+  <g>
+    
+    <polygon points="222,82 316,82 316,112 246,112 288,208 252,208 202,118" fill="url(#redFront)" stroke="url(#redBevel)" stroke-width="1.5" stroke-linejoin="round" />
+    
+    <line x1="224" y1="84" x2="314" y2="84" stroke="#991B1B" stroke-width="2" stroke-linecap="round" />
+  </g>
+
+  
+  <g>
+    
+    <polygon points="278,124 286,120 286,236 278,240" fill="#1F0204" />
+    
+    <polygon points="286,120 316,120 316,238 286,238" fill="url(#redFront)" stroke="url(#redBevel)" stroke-width="1.5" stroke-linejoin="round" />
+    
+    <line x1="288" y1="122" x2="314" y2="122" stroke="#991B1B" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+
+  
+  <path d="M 122 238 C 215 225, 315 178, 355 122" stroke="url(#orbitGrad)" stroke-width="2" stroke-linecap="round" fill="none" />
+</svg>
