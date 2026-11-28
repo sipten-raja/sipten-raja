@@ -75,24 +75,16 @@ Structured data cleaning, Power Query pipelines, and automated reporting systems
 
 ---
 
-### Featured Builds (Live Demos)
+### Featured Builds
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-  <a href="https://siptenraja.vercel.app/">
-    <img src="./portfolio-demo.gif" width="100%" alt="Sipten Raja Portfolio Demo" />
-  </a>
-  <br/><br/>
   <b>Sipten Raja Portfolio</b><br/>
   Next.js interactive showcase featuring spatial scroll motion, 3D depth, and sub-second mobile performance.<br/>
   <a href="https://siptenraja.vercel.app/"><b>Explore Live →</b></a>
 </td>
 <td width="50%" valign="top">
-  <a href="https://salesflow-tawny.vercel.app/">
-    <img src="./salesflow-demo.gif" width="100%" alt="SalesFlow SaaS Demo" />
-  </a>
-  <br/><br/>
   <b>SalesFlow — B2B SaaS Platform</b><br/>
   High-conversion SaaS interface built with React, crisp data hierarchy, and fluid interaction states.<br/>
   <a href="https://salesflow-tawny.vercel.app/"><b>Explore Live →</b></a>
@@ -100,16 +92,32 @@ Structured data cleaning, Power Query pipelines, and automated reporting systems
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <br/>
   <b>Nexa Financial Platform</b><br/>
   Executive fintech web application engineered with Next.js, Tailwind CSS, and structured analytics UX.<br/>
   <a href="https://nexa-financial-platform.vercel.app/"><b>Explore Live →</b></a>
 </td>
 <td width="50%" valign="top">
-  <br/>
   <b>Savora Hospitality</b><br/>
   High-conversion custom brand web experience designed for hospitality businesses with smooth visual storytelling.<br/>
   <a href="https://savora-restaurant-psi.vercel.app/"><b>Explore Live →</b></a>
+</td>
+</tr>
+</table>
+
+---
+
+### Behind The Builder
+
+<table width="100%">
+<tr>
+<td width="33%" align="center">
+  <img src="./image1.jpeg" width="100%" alt="Sipten Raja — Studio" />
+</td>
+<td width="33%" align="center">
+  <img src="./image2.jpeg" width="100%" alt="Sipten Raja — Deep Work" />
+</td>
+<td width="33%" align="center">
+  <img src="./image3.jpeg" width="100%" alt="Sipten Raja — Creative Vision" />
 </td>
 </tr>
 </table>
