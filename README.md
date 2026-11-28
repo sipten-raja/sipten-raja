@@ -2,11 +2,11 @@
 <div align="center">
 
 <a href="https://contra.com/sipten_raja_xi3dams0?referralExperimentNid=DEFAULT_REFERRAL_PROGRAM&referrerUsername=sipten_raja_xi3dams0">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090B,100:18181B&height=240&section=header&text=%E2%9C%A7%20WELCOME%20%E2%9C%A7&fontSize=44&fontColor=FAFAFA&fontAlignY=38&desc=Sipten%20Raja%20%C2%B7%20Independent%20Product%20Builder&descAlignY=62&descSize=17&descColor=A1A1AA" width="100%" alt="Sipten Raja Welcome" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090B,100:18181B&height=240§ion=header&text=%E2%9C%A7%20WELCOME%20%E2%9C%A7&fontSize=44&fontColor=FAFAFA&fontAlignY=38&desc=Sipten%20Raja%20%C2%B7%20Independent%20Product%20Builder&descAlignY=62&descSize=17&descColor=A1A1AA" width="100%" alt="Sipten Raja Welcome" />
 </a>
 
 <!-- FLUID TRANSITION WAVE -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:3B82F6,100:06B6D4&height=90&section=header" width="100%" alt="Fluid Transition" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:3B82F6,100:06B6D4&height=90§ion=header" width="100%" alt="Fluid Transition" />
 
 <br/>
 
@@ -14,7 +14,7 @@
 <table width="100%">
 <tr>
 <td width="30%" align="center" valign="middle">
-  <img src="./logo.png" width="190" alt="Sipten Raja Brand Logo" />
+  <img src="./logo.svg" width="190" alt="Sipten Raja Brand Logo" />
 </td>
 <td width="70%" valign="middle">
 
@@ -137,6 +137,6 @@ Structured data cleaning, Power Query pipelines, and automated reporting systems
 
 <div align="center">
 
-**Work With Me:** [Hire on Contra](https://contra.com/sipten_raja_xi3dams0?referralExperimentNid=DEFAULT_REFERRAL_PROGRAM&referrerUsername=sipten_raja_xi3dams0) &nbsp;·&nbsp; [siptenfreelance@gmail.com](mailto:siptenfreelance@gmail.com) &nbsp;·&nbsp; [siptenraja.vercel.app](https://siptenraja.vercel.app/)
+**Work With Me:** [Hire on Contra](https://contra.com/sipten_raja_xi3dams0?referralExperimentNid=DEFAULT_REFERRAL_PROGRAM&referrerUsername=sipten_raja_xi3dams0)  ·  [siptenfreelance@gmail.com](mailto:siptenfreelance@gmail.com)  ·  [siptenraja.vercel.app](https://siptenraja.vercel.app/)
 
 </div>
