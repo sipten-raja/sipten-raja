@@ -19,9 +19,9 @@
 <td width="70%" valign="middle">
 
 # Sipten Raja
-**Independent Product Builder · SaaS, 3D Web & n8n AI Systems**
+**Independent Product Builder · SaaS, 3D Web & Agentic AI Systems**
 
-I architect full-stack SaaS products, custom 3D web experiences, and autonomous n8n AI workflows for founders — shipped end-to-end in code with zero agency bloat.
+I design and engineer flagship SaaS products, interactive 3D web experiences, autonomous Agentic AI workflows, and executive BI pipelines — shipped end-to-end in code with zero agency bloat.
 
 <br/>
 
@@ -46,7 +46,7 @@ I architect full-stack SaaS products, custom 3D web experiences, and autonomous 
 <tr>
 <td width="50%" valign="top">
 
-**3D Web & Fluid Motion**  
+**3D Web, UI/UX & Fluid Motion**  
 Interactive Three.js / WebGL scenes, GSAP scroll systems, and smooth 60fps UI transitions engineered directly in production.
 
 </td>
@@ -60,14 +60,14 @@ End-to-end web applications built with Next.js, React, TypeScript, and Node.js �
 <tr>
 <td width="50%" valign="top">
 
-**Autonomous n8n AI Systems**  
-Custom multi-agent workflows, outbound pipelines, and API orchestrations that eliminate manual operational bottlenecks.
+**Agentic AI & n8n Systems**  
+Autonomous multi-agent workflows, RAG chatbots, outbound pipelines, and API orchestrations built to run 24/7.
 
 </td>
 <td width="50%" valign="top">
 
-**Data Pipelines & Power Query**  
-Structured data cleaning, Power Query pipelines, and automated reporting systems built for operational clarity.
+**Data Pipelines & Power Query BI**  
+Structured data cleaning, automated Power Query workflows, and executive reporting systems built for operational clarity.
 
 </td>
 </tr>
@@ -106,24 +106,6 @@ Structured data cleaning, Power Query pipelines, and automated reporting systems
 
 ---
 
-### Behind The Builder
-
-<table width="100%">
-<tr>
-<td width="33%" align="center">
-  <img src="./image1.jpeg" width="100%" alt="Sipten Raja — Studio" />
-</td>
-<td width="33%" align="center">
-  <img src="./image2.jpeg" width="100%" alt="Sipten Raja — Deep Work" />
-</td>
-<td width="33%" align="center">
-  <img src="./image3.jpeg" width="100%" alt="Sipten Raja — Creative Vision" />
-</td>
-</tr>
-</table>
-
----
-
 ### Stack & Tooling
 
 <div align="center">
@@ -136,15 +118,51 @@ Structured data cleaning, Power Query pipelines, and automated reporting systems
 <img src="https://img.shields.io/badge/GSAP-09090B?style=for-the-badge&logo=greensock&logoColor=88CE02" alt="GSAP" />
 <img src="https://img.shields.io/badge/Framer_Motion-09090B?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
 <img src="https://img.shields.io/badge/n8n-09090B?style=for-the-badge&logo=n8n&logoColor=EA4B71" alt="n8n" />
-<img src="https://img.shields.io/badge/AI_Agents-09090B?style=for-the-badge&logo=openai&logoColor=white" alt="AI Agents" />
-<img src="https://img.shields.io/badge/Power_Query-09090B?style=for-the-badge&logoColor=white" alt="Power Query" />
+<img src="https://img.shields.io/badge/Agentic_AI-09090B?style=for-the-badge&logo=openai&logoColor=white" alt="Agentic AI" />
+<img src="https://img.shields.io/badge/Power_Query_BI-09090B?style=for-the-badge&logoColor=white" alt="Power Query BI" />
 
 </div>
 
 ---
 
+### Flagship Services
+
+<table width="100%">
+<tr>
+<td width="33%" align="center" valign="top">
+  <a href="https://contra.com/sipten_raja_xi3dams0?referralExperimentNid=DEFAULT_REFERRAL_PROGRAM&referrerUsername=sipten_raja_xi3dams0">
+    <img src="./SERVICE1.png" width="100%" alt="Web, UI/UX & SaaS" />
+  </a>
+  <br/><br/>
+  <b>Web, UI/UX & SaaS</b><br/>
+  <sub>Next.js, Three.js & 3D motion</sub><br/>
+  <a href="https://contra.com/sipten_raja_xi3dams0?referralExperimentNid=DEFAULT_REFERRAL_PROGRAM&referrerUsername=sipten_raja_xi3dams0"><b>Book on Contra →</b></a>
+</td>
+<td width="33%" align="center" valign="top">
+  <a href="https://contra.com/sipten_raja_xi3dams0?referralExperimentNid=DEFAULT_REFERRAL_PROGRAM&referrerUsername=sipten_raja_xi3dams0">
+    <img src="./SERVICE2.png" width="100%" alt="Agentic AI & n8n" />
+  </a>
+  <br/><br/>
+  <b>Agentic AI & n8n</b><br/>
+  <sub>Autonomous agents & AI chatbots</sub><br/>
+  <a href="https://contra.com/sipten_raja_xi3dams0?referralExperimentNid=DEFAULT_REFERRAL_PROGRAM&referrerUsername=sipten_raja_xi3dams0"><b>Book on Contra →</b></a>
+</td>
+<td width="33%" align="center" valign="top">
+  <a href="https://contra.com/sipten_raja_xi3dams0?referralExperimentNid=DEFAULT_REFERRAL_PROGRAM&referrerUsername=sipten_raja_xi3dams0">
+    <img src="./SERVICE3.png" width="100%" alt="Data & Power Query BI" />
+  </a>
+  <br/><br/>
+  <b>Data & Power Query BI</b><br/>
+  <sub>Automated BI & data pipelines</sub><br/>
+  <a href="https://contra.com/sipten_raja_xi3dams0?referralExperimentNid=DEFAULT_REFERRAL_PROGRAM&referrerUsername=sipten_raja_xi3dams0"><b>Book on Contra →</b></a>
+</td>
+</tr>
+</table>
+
+<br/>
+
 <div align="center">
 
-**Work With Me:** [Hire on Contra](https://contra.com/sipten_raja_xi3dams0?referralExperimentNid=DEFAULT_REFERRAL_PROGRAM&referrerUsername=sipten_raja_xi3dams0)  ·  [siptenfreelance@gmail.com](mailto:siptenfreelance@gmail.com)  ·  [siptenraja.vercel.app](https://siptenraja.vercel.app/)
+**Direct Inquiries:** [Hire on Contra](https://contra.com/sipten_raja_xi3dams0?referralExperimentNid=DEFAULT_REFERRAL_PROGRAM&referrerUsername=sipten_raja_xi3dams0)  ·  [siptenfreelance@gmail.com](mailto:siptenfreelance@gmail.com)  ·  [siptenraja.vercel.app](https://siptenraja.vercel.app/)
 
 </div>
